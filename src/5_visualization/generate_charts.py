@@ -8,7 +8,7 @@ import snowflake.connector
 print("Connecting to Snowflake...")
 conn = snowflake.connector.connect(
     user="SHOURYAREDDY",
-    password="Bentenoo7@1234",  # Replace with your password
+    password="",  # Replace with your password
     account="TKMAZJY-DM78032",
     warehouse="COMPUTE_WH",
     database="STOCK_MARKET_DB",
